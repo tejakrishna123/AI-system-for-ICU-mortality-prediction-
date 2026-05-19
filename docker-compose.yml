@@ -1,0 +1,9 @@
+services:
+  icu-mortality-api:
+    build:
+      context: ..
+      dockerfile: part2_deployment/Dockerfile
+    container_name: icu-mortality-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

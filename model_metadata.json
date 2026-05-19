@@ -1,0 +1,14 @@
+{
+  "model_version": "20260327T205159Z",
+  "trained_at_utc": "2026-03-27T20:51:59.308440+00:00",
+  "best_model_name": "logistic_regression",
+  "target_mapping": {
+    "Alive": 0,
+    "Expired": 1
+  },
+  "test_metrics": {
+    "test_roc_auc": 0.7522142336146712,
+    "test_avg_precision": 0.2593291913024516,
+    "test_f1": 0.2875816993464052
+  }
+}
